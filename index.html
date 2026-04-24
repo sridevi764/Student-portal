@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="box">
+  <h2>Login</h2>
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+  
+  <select id="role">
+    <option value="student">Student</option>
+    <option value="admin">Admin</option>
+  </select>
+
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="student" style="display:none">
+  <header><h1>Student Dashboard</h1></header>
+
+  <nav>
+    <button onclick="showStudent('profile')">Profile</button>
+    <button onclick="showStudent('results')">Results</button>
+    <button onclick="showStudent('ann')">Announcements</button>
+  </nav>
+
+  <div id="profile" class="box">
+    <h3>Profile</h3>
+    <p>Name: SRIJA DUBA</p>
+    <p>Hall Ticket: 2611456780</p>
+    <p>Course: ECE</p>
+  </div>
+
+  <div id="results" class="box" style="display:none">
+    <h3>Results</h3>
+    <input id="ht" placeholder="Hall Ticket">
+    <button onclick="getResult()">Check</button>
+    <div id="result"></div>
+  </div>
+
+  <div id="ann" class="box" style="display:none">
+    <h3>Announcements</h3>
+    <ul id="annList"></ul>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="admin" style="display:none">
+  <header><h1>Admin Panel</h1></header>
+
+  <div class="box">
+    <h3>Add Result</h3>
+    <input id="aht" placeholder="Hall Ticket">
+    <input id="marks" placeholder="Marks">
+    <button onclick="addResult()">Add</button>
+  </div>
+
+  <div class="box">
+    <h3>Add Announcement</h3>
+    <input id="newAnn" placeholder="Announcement">
+    <button onclick="addAnn()">Add</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

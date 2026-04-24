@@ -1,0 +1,67 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+body{
+  background:#eef2f3;
+  text-align:center;
+}
+
+/* header */
+header{
+  background:#2c3e50;
+  color:white;
+  padding:20px;
+}
+
+/* box */
+.box{
+  background:white;
+  margin:20px auto;
+  padding:20px;
+  width:80%;
+  max-width:500px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* inputs */
+input, select{
+  width:90%;
+  padding:10px;
+  margin:10px;
+}
+
+/* buttons */
+button{
+  padding:10px 20px;
+  background:#27ae60;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#219150;
+}
+
+/* nav */
+nav{
+  margin:15px;
+}
+
+nav button{
+  background:#3498db;
+  margin:5px;
+}
+
+nav button:hover{
+  background:#2980b9;
+}
+
+/* result */
+.pass{ color:green; }
+.fail{ color:red; }
